@@ -1,14 +1,18 @@
 # Introduction
 
+The purpose of this document is to collect, analyze, and define high-level needs and features of 'Justin's Email Server Setup' system. It focuses on the capabilities needed by the stakeholders, and the target users, and why these needs exist. The details of how 'Justin's Email Server Setup' system fulfills these needs are detailed in the use-case and supplementary specifications.
+
 ## Purpose
 
 **The purpose of this document is to define the high-level requirements of 'Justin's Email Server Setup' system in terms of the needs of the end users.**
 
 ## Scope
 
-This Vision Document applies to 'Justin's Email Server Setup' system, which will be developed as an open source application so that anyone may contribute.
+This Vision Document applies to 'Justin's Email Server Setup' system, which will be developed as an open source application so that anyone may contribute. This system will perform the operations necessary to set up a working email server on a machine running Arch Linux.
 
 ## Definitions, Acronyms, and Abbreviations
+
+See Glossary document.
 
 ## References
 

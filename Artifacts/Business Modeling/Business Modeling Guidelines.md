@@ -1,1 +1,0 @@
-# Business Modeling Guidelines
